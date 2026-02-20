@@ -1,0 +1,38 @@
+.delete-modal {
+  max-width: 400px;
+  padding: 1.25rem;
+}
+
+.delete-modal-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.delete-modal-text {
+  margin: 0 0 1.5rem 0;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.delete-modal-text strong {
+  color: var(--text);
+}
+
+.btn-danger {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  background: var(--error);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
